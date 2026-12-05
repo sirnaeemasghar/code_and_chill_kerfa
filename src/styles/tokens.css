@@ -1,0 +1,281 @@
+:root {
+  --font: "Urbanist", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Type scale */
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 12.5px;
+  --fs-md: 13.5px;
+  --fs-base: 14px;
+  --fs-lg: 15px;
+  --fs-xl: 17px;
+  --fs-2xl: 20px;
+  --fs-3xl: 22px;
+  --fs-4xl: 26px;
+  --fs-display: 34px;
+
+  /* Layout */
+  --wrap: min(1440px, calc(100% - 40px));
+  --gap: 16px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --blur: blur(26px) saturate(1.6);
+
+  /* Light theme (default :root) */
+  --bg: #e7e0d6;
+  --veil: linear-gradient(180deg, #f7f2ebbd 0%, #f7f2eb9e 210px, #f7f2eb24 400px, #f7f2eb1a 70%, #f7f2eb38 100%);
+
+  --glass: #fffcf8b3;
+  --glass-hi: #fffdfad6;
+  --glass-pop: #fcf9f4d6;
+  --glass-bar: #fffcf89e;
+  --well: #ffffff6b;
+  --well-2: #46342211;
+  --well-3: #4634221c;
+  --pill: #fffffff0;
+
+  --rim: #ffffffd9;
+  --edge: #543e281a;
+  --line: #4634221c;
+  --line-2: #46342233;
+
+  --ink: #1d1a16;
+  --ink-2: #3a342c;
+  --muted: #51483e;
+  --mono-ink: #1d1a16;
+
+  /* Default accent: terracotta */
+  --accent: #ad4622;
+  --accent-ink: #ffffff;
+  --accent-hi: #953c1d;
+  --accent-soft: #ad46221f;
+  --accent-text: #8a361a;
+
+  /* Semantic status */
+  --good: #155435;
+  --good-soft: #1e6b4424;
+  --warn: #6c4505;
+  --warn-soft: #b074122b;
+  --bad: #9a2533;
+  --bad-soft: #a92d3b21;
+  --info: #17575e;
+  --info-soft: #176b7421;
+
+  /* Channel series */
+  --ch-trade: #2450a6;
+  --ch-hospitality: #c07f23;
+  --ch-retail: #2f7d72;
+  --ch-direct: #b85a3a;
+
+  /* Shadows */
+  --shadow: 0 1px 1px #4630180d, 0 22px 44px -30px #4630188c;
+  --shadow-lg: 0 2px 6px #46301814, 0 40px 80px -30px #3222108c;
+  --card-grad: linear-gradient(140deg, #ffffff33, #ffffff00 38%), linear-gradient(180deg, var(--glass-hi), var(--glass) 46%);
+}
+
+html[data-theme="dark"] {
+  --bg: #12110f;
+  --veil: linear-gradient(180deg, #0e0c0abd 0%, #0e0c0aa3 210px, #0e0c0a75 400px, #0e0c0a75 70%, #0e0c0a99 100%);
+
+  --glass: #1c1916ad;
+  --glass-hi: #26221ebd;
+  --glass-pop: #1e1c19db;
+  --glass-bar: #1c1a179e;
+  --well: #fff5e80f;
+  --well-2: #fff5e80f;
+  --well-3: #fff5e81c;
+  --pill: #fff8ee1c;
+
+  --rim: #fff8ee21;
+  --edge: #fff8ee14;
+  --line: #fff5e81a;
+  --line-2: #fff5e82e;
+
+  --ink: #f4efe8;
+  --ink-2: #ddd6cb;
+  --muted: #c4bbaf;
+  --mono-ink: #1d1a16;
+
+  --accent: #f0a07a;
+  --accent-ink: #2b1208;
+  --accent-hi: #f4b391;
+  --accent-soft: #f0a07a29;
+  --accent-text: #f6b898;
+
+  --good: #84d9aa;
+  --good-soft: #76cf9e26;
+  --warn: #f0c477;
+  --warn-soft: #e7b66026;
+  --bad: #f6a2ab;
+  --bad-soft: #f2919c26;
+  --info: #86d3c8;
+  --info-soft: #86d3c826;
+
+  --ch-trade: #8fb2f6;
+  --ch-hospitality: #e3a64e;
+  --ch-retail: #6cc2b3;
+  --ch-direct: #e08a68;
+
+  --shadow: 0 1px 1px #00000040, 0 24px 48px -28px #000c;
+  --shadow-lg: 0 2px 6px #00000059, 0 40px 80px -30px #000000e6;
+  --card-grad: linear-gradient(140deg, #fff8ee0d, #fff8ee00 38%), linear-gradient(180deg, var(--glass-hi), var(--glass) 46%);
+}
+
+/* 7 Accent Presets */
+html[data-accent="cobalt"] {
+  --accent: #2450a6;
+  --accent-ink: #ffffff;
+  --accent-hi: #1d428a;
+  --accent-soft: #2450a61f;
+  --accent-text: #1d428a;
+}
+html[data-theme="dark"][data-accent="cobalt"] {
+  --accent: #8fb2f6;
+  --accent-ink: #0c1b3a;
+  --accent-hi: #a9c4f8;
+  --accent-soft: #8fb2f629;
+  --accent-text: #a9c4f8;
+}
+
+html[data-accent="forest"] {
+  --accent: #2c6a45;
+  --accent-ink: #ffffff;
+  --accent-hi: #225537;
+  --accent-soft: #2c6a451f;
+  --accent-text: #225537;
+}
+html[data-theme="dark"][data-accent="forest"] {
+  --accent: #86d3a2;
+  --accent-ink: #0c2616;
+  --accent-hi: #a0deb7;
+  --accent-soft: #86d3a229;
+  --accent-text: #a0deb7;
+}
+
+html[data-accent="graphite"] {
+  --accent: #2b2825;
+  --accent-ink: #ffffff;
+  --accent-hi: #1d1a16;
+  --accent-soft: #2b28251a;
+  --accent-text: #1d1a16;
+}
+html[data-theme="dark"][data-accent="graphite"] {
+  --accent: #ece6dd;
+  --accent-ink: #1d1a16;
+  --accent-hi: #f7f2eb;
+  --accent-soft: #ece6dd24;
+  --accent-text: #f7f2eb;
+}
+
+html[data-accent="amber"] {
+  --accent: #8f5c08;
+  --accent-ink: #ffffff;
+  --accent-hi: #734905;
+  --accent-soft: #8f5c081f;
+  --accent-text: #734905;
+}
+html[data-theme="dark"][data-accent="amber"] {
+  --accent: #f0c477;
+  --accent-ink: #2b1d05;
+  --accent-hi: #f5d293;
+  --accent-soft: #f0c47729;
+  --accent-text: #f5d293;
+}
+
+html[data-accent="teal"] {
+  --accent: #0c6762;
+  --accent-ink: #ffffff;
+  --accent-hi: #08524e;
+  --accent-soft: #0c67621f;
+  --accent-text: #08524e;
+}
+html[data-theme="dark"][data-accent="teal"] {
+  --accent: #5cc4b8;
+  --accent-ink: #052623;
+  --accent-hi: #7fd2c8;
+  --accent-soft: #5cc4b829;
+  --accent-text: #7fd2c8;
+}
+
+html[data-accent="rose"] {
+  --accent: #b3325a;
+  --accent-ink: #ffffff;
+  --accent-hi: #942648;
+  --accent-soft: #b3325a1f;
+  --accent-text: #942648;
+}
+html[data-theme="dark"][data-accent="rose"] {
+  --accent: #f293ae;
+  --accent-ink: #2d0914;
+  --accent-hi: #f6adc2;
+  --accent-soft: #f293ae29;
+  --accent-text: #f6adc2;
+}
+
+/* Solid surfaces override */
+html.is-solid {
+  --blur: none;
+  --glass: #f6f1ea;
+  --glass-hi: #fbf8f3;
+  --glass-pop: #faf6f0;
+  --glass-bar: #f6f1ea;
+}
+html.is-solid[data-theme="dark"] {
+  --glass: #1c1916;
+  --glass-hi: #24201c;
+  --glass-pop: #201d19;
+  --glass-bar: #1c1916;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --blur: none;
+    --glass: #f6f1ea;
+    --glass-hi: #fbf8f3;
+    --glass-pop: #faf6f0;
+    --glass-bar: #f6f1ea;
+  }
+  html[data-theme="dark"] {
+    --glass: #1c1916;
+    --glass-hi: #24201c;
+    --glass-pop: #201d19;
+    --glass-bar: #1c1916;
+  }
+}
+
+/* View Transitions API circular theme switch */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 2147483646;
+  animation: vt-theme-reveal 900ms cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes vt-theme-reveal {
+  from {
+    clip-path: circle(0px at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+  to {
+    clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 50%));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
